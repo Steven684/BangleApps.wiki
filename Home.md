@@ -1,3 +1,3 @@
 Welcome to the BangleApps wiki!
 
-My name is Steven.
+My name is Steven, and I have just added the [Around Clock](https://github.com/Steven684/BangleApps/tree/master/apps/sdbaroundclock).
